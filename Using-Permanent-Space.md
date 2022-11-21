@@ -42,10 +42,20 @@ Migrating objects to PermSpace
 
 To migrate objects to permSpace is need to load the following baseline:
 
-```
+```smalltalk
 Metacello new
 	baseline: 'PermSpaceSupport';
 	repository: 'github://tesonep/PermSpaceSupport:main';
 	load
 ```
+Then execute the expression to migrate the objects:
 
+```smalltalk
+aPermSpace := PermSpaceInBulk  new.
+
+RPackageOrganizer default packages
+	do: [ :e | e moveContentToPermSpace: aPermSpace ]
+```
+
+And save the image, the saved image will have saved the objects in the permanent Space.
+ 
