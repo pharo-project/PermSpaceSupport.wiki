@@ -54,7 +54,8 @@ Then execute the expression to migrate the objects:
 aPermSpace := PermSpaceInBulk  new.
 
 RPackageOrganizer default packages
-	do: [ :e | e moveContentToPermSpace: aPermSpace ]
+	do: [ :e | e moveContentToPermSpace: aPermSpace ].
+aPermSpace flush
 ```
 
 And save the image, the saved image will have saved the objects in the permanent Space.
