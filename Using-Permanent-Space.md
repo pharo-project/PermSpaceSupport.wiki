@@ -1,3 +1,7 @@
+For using the perm space two steps are needed. 
+1) Convert the image to the new composed format.
+2) Execute the image with the new VM.
+
 Clonning the repository
 -----------------------
 
@@ -60,3 +64,11 @@ aPermSpace flush
 
 And save the image, the saved image will have saved the objects in the permanent Space.
  
+Already built artifacts
+=======================
+
+The conversion image is already generated in (https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/lastCompletedBuild/artifact/VMMaker-Image.zip)[https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/lastCompletedBuild/artifact/VMMaker-Image.zip]
+
+The VMs can be accessed here: 
+
+(https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/lastCompletedBuild/artifact/)[https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/lastCompletedBuild/artifact/]
