@@ -49,7 +49,7 @@ To migrate objects to permSpace is need to load the following baseline:
 ```smalltalk
 Metacello new
 	baseline: 'PermSpaceSupport';
-	repository: 'github://tesonep/PermSpaceSupport:main';
+	repository: 'github://pharo-project/PermSpaceSupport:main';
 	load
 ```
 Then execute the expression to migrate the objects:
