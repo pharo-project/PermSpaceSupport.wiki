@@ -67,9 +67,9 @@ And save the image, the saved image will have saved the objects in the permanent
 Already built artifacts
 =======================
 
-The conversion image is already generated in [https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/29/artifact/VMMaker-Image.zip](https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/29/artifact/VMMaker-Image.zip)
+The conversion image is already generated in [https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/52/artifact/VMMaker-Image.zip](https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/52/artifact/VMMaker-Image.zip)
 
 The VMs can be accessed here: 
 
-[https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/29/artifact/](https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/29/artifact/)
+[https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/52/artifact/](https://ci.inria.fr/pharo-ci-jenkins2/job/pharo-vm/view/change-requests/job/PR-488/52/artifact/)
 
