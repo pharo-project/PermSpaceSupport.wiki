@@ -52,6 +52,8 @@ Metacello new
 	repository: 'github://pharo-project/PermSpaceSupport:main';
 	load
 ```
+## Migrating Classes, Methods and Literals
+
 Then execute the expression to migrate the objects:
 
 ```smalltalk
@@ -60,6 +62,16 @@ aPermSpace := PermSpaceInBulk  new.
 RPackageOrganizer default packages
 	do: [ :e | e moveContentToPermSpace: aPermSpace ].
 aPermSpace flush
+```
+
+And save the image, the saved image will have saved the objects in the permanent Space.
+
+## Migrating All Old Spaces to Perm Space
+
+Then execute the expression to migrate all objects:
+
+```smalltalk
+PermSpace new moveToPermSpaceAllOldObjects
 ```
 
 And save the image, the saved image will have saved the objects in the permanent Space.
