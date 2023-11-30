@@ -49,8 +49,9 @@ To migrate objects to permSpace is need to load the following baseline:
 ```smalltalk
 Metacello new
 	baseline: 'PermSpaceSupport';
-	repository: 'github://pharo-project/PermSpaceSupport:main';
-	load
+	repository: 'github://pharo-project/PermSpaceSupport:v1.0.0';
+	onConflictUseIncoming;
+	load.
 ```
 ## Migrating Classes, Methods and Literals
 
